@@ -1,0 +1,117 @@
+[
+  {
+    "id": "pm_kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "category": "subsidy",
+    "benefits": "₹6,000 per year income support provided in three equal quarterly installments of ₹2,000 directly transferred to farmers' bank accounts via DBT.",
+    "eligibility": "All landholding farmer families having cultivable landholding in their names. Excludes institutional landholders, government employees, income tax payees, and professionals.",
+    "documentsRequired": [
+      "Aadhaar Card linked to Mobile Number",
+      "Land ownership record (Khatauni / RoR / Patta)",
+      "Bank Account details (Aadhaar linked)",
+      "Farmer ID / State Registration Number"
+    ],
+    "howToApply": "Online via official portal pmkisan.gov.in using 'New Farmer Registration' or visit your nearest Common Service Centre (CSC) / Agriculture Department office.",
+    "officialLink": "https://pmkisan.gov.in",
+    "deadline": "Open round the year for ongoing enrollment and eKYC verification.",
+    "lastVerified": "2026-03-01",
+    "applicableStates": ["All"],
+    "targetCrops": ["All Crops"],
+    "minLandAcre": 0,
+    "maxLandAcre": 100
+  },
+  {
+    "id": "pmfby_crop_insurance",
+    "category": "insurance",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "benefits": "Comprehensive risk insurance covering yield losses due to non-preventable natural risks (drought, flood, pest outbreaks, localized hailstorm). Premium subsidized: Farmer pays only 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+    "eligibility": "All farmers growing notified crops in notified areas including sharecroppers and tenant farmers. Both loanee and non-loanee farmers are eligible.",
+    "documentsRequired": [
+      "Aadhaar Card",
+      "Land Record Certificate (LPC / Jamabandi)",
+      "Sowing Certificate issued by Patwari / Village Agriculture Extension Officer",
+      "Bank Passbook copy showing IFSC and Account Number"
+    ],
+    "howToApply": "Apply online at pmfby.gov.in, through the Crop Insurance Mobile App, at bank branches, or via Village CSCs within cut-off dates.",
+    "officialLink": "https://pmfby.gov.in",
+    "deadline": "Seasonal cut-off: July 31 for Kharif crops; December 31 for Rabi crops (verify on state portal).",
+    "lastVerified": "2026-02-15",
+    "applicableStates": ["All"],
+    "targetCrops": ["Cardamom", "Cowpea", "Bitter Gourd", "Nutmeg", "Tomato", "Potato", "Banana", "Chilli", "All notified spice & horticulture crops"],
+    "minLandAcre": 0.1
+  },
+  {
+    "id": "kisan_credit_card",
+    "category": "credit",
+    "name": "Kisan Credit Card (KCC) Scheme",
+    "benefits": "Short-term revolving credit up to ₹3,00,000 at concessional interest rate of 4% per annum (with timely repayment incentive of 3% subvention). Covers cost of seeds, fertilizers, pesticides, and post-harvest expenses.",
+    "eligibility": "Individual/joint cultivators, owner cultivators, tenant farmers, oral lessees, and Self Help Groups (SHGs) of farmers.",
+    "documentsRequired": [
+      "Duly filled bank application form",
+      "Identity and Address Proof (Aadhaar, Voter ID)",
+      "Land record documents certified by revenue authority",
+      "Cropping pattern details"
+    ],
+    "howToApply": "Submit form to your local commercial bank, Regional Rural Bank (RRB), or Cooperative Bank branch.",
+    "officialLink": "https://www.myscheme.gov.in/schemes/kcc",
+    "deadline": "Open throughout the year.",
+    "lastVerified": "2026-01-20",
+    "applicableStates": ["All"],
+    "targetCrops": ["All Crops"]
+  },
+  {
+    "id": "soil_health_card",
+    "category": "soil_health",
+    "name": "Soil Health Card Scheme",
+    "benefits": "Provides free soil testing and a periodic Soil Health Card containing status of 12 nutrient parameters (N, P, K, S, Zn, Fe, Cu, Mn, Bo, pH, EC, OC) with customized dosage recommendations for fertilizers to reduce input costs.",
+    "eligibility": "Open to all farmers possessing agricultural land in participating village blocks.",
+    "documentsRequired": [
+      "Farmer Name and Contact Number",
+      "Land parcel survey / Khasra number"
+    ],
+    "howToApply": "Soil samples collected from farmer's field by village agriculture staff or submitted directly to the district Soil Testing Laboratory (STL).",
+    "officialLink": "https://soilhealth.dac.gov.in",
+    "deadline": "Continuous cycle every 2-3 years per revenue village.",
+    "lastVerified": "2026-02-01",
+    "applicableStates": ["All"],
+    "targetCrops": ["All Crops"]
+  },
+  {
+    "id": "pmksy_micro_irrigation",
+    "category": "subsidy",
+    "name": "PM Krishi Sinchayee Yojana - Per Drop More Crop (Micro-Irrigation)",
+    "benefits": "Financial assistance / subsidy of 45% to 55% of benchmark cost for installation of Drip and Sprinkler irrigation systems to conserve water and boost crop yield.",
+    "eligibility": "Small and marginal farmers receive up to 55% subsidy; other farmers receive up to 45% subsidy. Must possess confirmed water source (borewell/well/canal).",
+    "documentsRequired": [
+      "Land ownership title deed / 7/12 extract",
+      "Electricity bill or certificate proving functional water source",
+      "Bank Account details",
+      "Aadhaar Card"
+    ],
+    "howToApply": "Register on the State Agriculture / Horticulture Department DBT portal or through empanelled micro-irrigation vendors.",
+    "officialLink": "https://pmksy.gov.in",
+    "deadline": "State-specific financial year budget allocation window.",
+    "lastVerified": "2026-02-10",
+    "applicableStates": ["All"],
+    "targetCrops": ["Horticulture Crops", "Cardamom", "Nutmeg", "Bitter Gourd", "Cowpea", "Banana", "Tomato", "Chilli"]
+  },
+  {
+    "id": "smam_farm_machinery",
+    "category": "equipment",
+    "name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+    "benefits": "40% to 50% subsidy on purchase of agricultural implements (tractors, power tillers, rotavators, sprayers, harvesters, drone sprayers) or establishment of Custom Hiring Centres (CHC).",
+    "eligibility": "Individual farmers, Farmer Producer Organizations (FPOs), Cooperative Societies, and rural youth entrepreneurs.",
+    "documentsRequired": [
+      "Aadhaar Card and Passport Photo",
+      "Land ownership Record (Khatauni)",
+      "Bank Passbook copy",
+      "Caste Certificate (if claiming SC/ST marginal subsidy)"
+    ],
+    "howToApply": "Online application at agrimachinery.nic.in choosing the required equipment and authorized dealer.",
+    "officialLink": "https://agrimachinery.nic.in",
+    "deadline": "Subject to annual state quota and lottery / first-come verification.",
+    "lastVerified": "2026-01-15",
+    "applicableStates": ["All"],
+    "targetCrops": ["All Crops"]
+  }
+]

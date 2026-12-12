@@ -1,0 +1,1059 @@
+[
+  {
+    "id": "tomato_early_blight",
+    "crop": "Tomato",
+    "diseaseName": "Early Blight",
+    "scientificName": "Alternaria solani",
+    "cause": "Fungal pathogen surviving in crop debris and soil; favored by warm temperatures (24-29°C) and heavy dew or rain.",
+    "symptoms": [
+      "Small dark brown to black spots on older lower leaves",
+      "Concentric ring 'target board' pattern within spots",
+      "Yellow chlorotic halo surrounding lesions",
+      "Premature leaf drop causing sunscald on fruits"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Rotate crops with non-solanaceous crops for at least 2-3 years",
+        "Stake plants and prune lower suckers to promote air circulation",
+        "Mulch around plant bases to prevent soil splash onto foliage",
+        "Spray Neem seed kernel extract (NSKE 5%) or Trichoderma viride (10g/L)"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Mancozeb 75% WP",
+          "targetStage": "Foliar spray at first appearance of spots",
+          "dosage": "2.0 - 2.5 g per liter of water",
+          "applicationMethod": "High volume foliar spray ensuring complete coverage of leaf undersides",
+          "sprayTiming": "Early morning or late afternoon; avoid spraying in strong wind",
+          "intervalDays": 7,
+          "phiDays": 7,
+          "reiHours": 24
+        },
+        {
+          "activeIngredient": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "targetStage": "Systemic therapeutic treatment during active disease spread",
+          "dosage": "1.0 ml per liter of water",
+          "applicationMethod": "Foliar spray with flat fan nozzle",
+          "sprayTiming": "Dry foliage with calm winds (<10 km/h)",
+          "intervalDays": 10,
+          "phiDays": 5,
+          "reiHours": 12
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "N95 or chemical respirator",
+        "Nitrile gloves",
+        "Eye protection goggles",
+        "Full sleeve clothing and rubber boots"
+      ],
+      "mixingHandling": [
+        "Mix in open, well-ventilated outdoor areas",
+        "Never use bare hands; use dedicated measuring cylinders",
+        "Triple rinse measuring tools into spray tank"
+      ],
+      "storageDisposal": [
+        "Store in original container under lock and key away from food and animal feed",
+        "Puncture empty containers and dispose through certified hazardous waste channels; never burn or bury"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Do not spray during active bee foraging hours (mid-morning to afternoon).",
+        "waterProtection": "Keep a 15-meter buffer zone away from ponds, streams, and open wells."
+      },
+      "firstAid": "If on skin, wash with abundant soap and water for 15 minutes. If in eyes, flush with clean water holding eyelids open. If inhaled, move to fresh air.",
+      "poisonHelpline": "National Poisons Information Centre (NPIC): 1800-116-117"
+    },
+    "disclaimer": "Verify with your local agriculture extension officer (KVK) and check current approved label claims before application.",
+    "isCurated": true
+  },
+  {
+    "id": "tomato_late_blight",
+    "crop": "Tomato",
+    "diseaseName": "Late Blight",
+    "scientificName": "Phytophthora infestans",
+    "cause": "Oomycete water mold thriving in cool, wet weather (12-22°C) with prolonged leaf wetness (>90% RH).",
+    "symptoms": [
+      "Water-soaked pale green to dark brown lesions on leaf edges",
+      "White fuzzy mildew mold on leaf undersides in humid mornings",
+      "Rapidly turning whole vines black and rotted",
+      "Firm, dark, greasy blotches on green fruits"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Use certified disease-free transplants and resistant varieties (e.g. Arka Rakshak, Kashi Amrit)",
+        "Drip irrigation instead of overhead sprinkler to keep foliage completely dry",
+        "Destroy and burn severely infected vines immediately outside field",
+        "Copper oxychloride 50% WP spray (3g/L) for protective barrier"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Metalaxyl 8% + Mancozeb 64% WP",
+          "targetStage": "Systemic and contact control at initial weather risk or onset",
+          "dosage": "2.5 g per liter of water",
+          "applicationMethod": "Foliar spray with fine droplets covering upper and lower canopy",
+          "sprayTiming": "Prior to forecast rainfall event if foliage is dry",
+          "intervalDays": 7,
+          "phiDays": 7,
+          "reiHours": 24
+        },
+        {
+          "activeIngredient": "Cymoxanil 8% + Mancozeb 64% WP",
+          "targetStage": "Curative kickback treatment within 48 hours of infection",
+          "dosage": "3.0 g per liter of water",
+          "applicationMethod": "Foliar drenching",
+          "sprayTiming": "Calm morning, temperature under 28°C",
+          "intervalDays": 7,
+          "phiDays": 7,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Coverall apron",
+        "Chemical goggles",
+        "Heavy nitrile gloves",
+        "Washable gumboots"
+      ],
+      "mixingHandling": [
+        "Avoid breathing spray mist; stand upwind during tank agitation"
+      ],
+      "storageDisposal": [
+        "Keep dry and cool; avoid freezing"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Relatively low toxicity to honeybees once dried on leaves, but spray only when bees are inactive.",
+        "waterProtection": "Extremely toxic to aquatic invertebrates and fish. Avoid run-off into drainage ditches."
+      },
+      "firstAid": "Skin contact: wash immediately. Ingestion: seek medical attention with pesticide bottle label.",
+      "poisonHelpline": "NPIC 1800-116-117"
+    },
+    "disclaimer": "Chemical fungicides must only be applied when local warning advisories indicate high late blight risk.",
+    "isCurated": true
+  },
+  {
+    "id": "potato_early_blight",
+    "crop": "Potato",
+    "diseaseName": "Early Blight",
+    "scientificName": "Alternaria solani",
+    "cause": "Air-borne and seed-borne fungal spores causing defoliation and tuber dry rot.",
+    "symptoms": [
+      "Target-like ring lesions on mature foliage",
+      "Yellowing leaves that dry and curl like paper",
+      "Depressed corky brown skin lesions on harvested tubers"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Certified disease-free seed tubers",
+        "Adequate nitrogen and potassium nutrition to avoid plant stress",
+        "Crop rotation with cereals, maize, or legumes"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Chlorothalonil 75% WP",
+          "targetStage": "Preventive barrier spray starting 35-40 days after planting",
+          "dosage": "2.0 g per liter of water",
+          "applicationMethod": "Full canopy spray",
+          "sprayTiming": "Early morning before wind pick-up",
+          "intervalDays": 10,
+          "phiDays": 14,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Mask",
+        "Goggles",
+        "Gloves",
+        "Rubber boots"
+      ],
+      "mixingHandling": [
+        "Triple rinse empty containers into sprayer"
+      ],
+      "storageDisposal": [
+        "Secure container in cool chemical locker"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Spray in late evening when bees have returned to hives.",
+        "waterProtection": "Toxic to fish; maintain water buffer."
+      },
+      "firstAid": "Flush skin and eyes; provide clean fresh air.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Always consult your local Agriculture Extension Officer.",
+    "isCurated": true
+  },
+  {
+    "id": "cardamom_azhukal_rot",
+    "crop": "Cardamom",
+    "diseaseName": "Azhukal (Capsule & Rhizome Rot)",
+    "scientificName": "Phytophthora meadii",
+    "cause": "Oomycete pathogen thriving during heavy monsoon rains, high humidity (>85%), and poor shade/drainage in cardamom estates.",
+    "symptoms": [
+      "Water-soaked lesions on tender capsules and leaves that turn brownish-black",
+      "Foul-smelling soft rotting and premature dropping of capsules",
+      "White mycelial growth visible on infected capsules in wet weather",
+      "Yellowing and collapse of tillers when infection reaches the rhizome"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Regulate overhead shade to 40-50% before monsoon onset and clean drainage channels",
+        "Trash and remove infected panicles, capsules, and decaying plant debris",
+        "Apply Trichoderma harzianum (100g/clump) enriched with neem cake (1 kg/clump) at the base"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Bordeaux Mixture 1% (Copper Sulphate + Lime)",
+          "targetStage": "Prophylactic spray before and during peak monsoon",
+          "dosage": "10 g Copper Sulphate + 10 g Quick Lime per liter of water",
+          "applicationMethod": "Drench clump base and spray panicles/foliage thoroughly",
+          "sprayTiming": "Pre-monsoon (May-June) and mid-monsoon break",
+          "intervalDays": 30,
+          "phiDays": 14,
+          "reiHours": 24
+        },
+        {
+          "activeIngredient": "Potassium Phosphonate 40% SL or Metalaxyl-M + Mancozeb",
+          "targetStage": "Curative drench/spray at early capsule rot symptoms",
+          "dosage": "3.0 ml Potassium Phosphonate per liter of water",
+          "applicationMethod": "Foliar spray and soil drenching around root zone",
+          "sprayTiming": "During rain-free window",
+          "intervalDays": 21,
+          "phiDays": 14,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Nitrile gloves",
+        "Mask",
+        "Goggles",
+        "Full-sleeve clothing"
+      ],
+      "mixingHandling": [
+        "Prepare Bordeaux mixture fresh in plastic or earthen vessels; never use metal buckets"
+      ],
+      "storageDisposal": [
+        "Store fungicides away from spice drying yards and food"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Spray when pollinator activity is low.",
+        "waterProtection": "Avoid runoff into hill streams and estate check-dams."
+      },
+      "firstAid": "Wash skin and eyes with clean water for 15 minutes.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Consult Spices Board / KVK extension officer for estate-specific spray schedules.",
+    "isCurated": true
+  },
+  {
+    "id": "cardamom_katte_mosaic",
+    "crop": "Cardamom",
+    "diseaseName": "Katte (Cardamom Mosaic Virus)",
+    "scientificName": "Cardamom mosaic virus (vectored by Pentalonia nigronervosa)",
+    "cause": "Potyvirus transmitted persistently by the banana/cardamom aphid; spreads rapidly through infected suckers.",
+    "symptoms": [
+      "Broken pale-green and yellow-green mosaic streaks running parallel to leaf veins",
+      "Mottling on leaf sheaths and young shoots",
+      "Stunted clumps with slender tillers and drastically reduced panicle/capsule size"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Immediately rogue (uproot and burn) infected clumps and nearby symptomless volunteer hosts",
+        "Use only certified virus-free tissue-cultured plantlets or disease-free nurseries",
+        "Control vector aphids with Neem oil (3 ml/L) or Verticillium lecanii (5 g/L)"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Imidacloprid 17.8% SL (for aphid vector control)",
+          "targetStage": "Vector suppression around newly rogued or adjacent healthy clumps",
+          "dosage": "0.5 ml per liter of water",
+          "applicationMethod": "Targeted foliar and pseudostem spray on surrounding clumps",
+          "sprayTiming": "Early morning when aphids are stationary on young shoots",
+          "intervalDays": 21,
+          "phiDays": 21,
+          "reiHours": 12
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Nitrile gloves",
+        "Respirator mask",
+        "Goggles"
+      ],
+      "mixingHandling": [
+        "Measure accurately; do not mix with alkaline sprays"
+      ],
+      "storageDisposal": [
+        "Triple rinse and crush empty bottles"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "HIGHLY TOXIC TO BEES: Never spray during active flowering/foraging.",
+        "waterProtection": "Keep 20m buffer from streams."
+      },
+      "firstAid": "Move to fresh air; wash exposed skin thoroughly.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Viral infections cannot be cured chemically; roguing and aphid vector control are essential.",
+    "isCurated": true
+  },
+  {
+    "id": "cardamom_thrips_scab",
+    "crop": "Cardamom",
+    "diseaseName": "Cardamom Thrips (Capsule Scab Pest)",
+    "scientificName": "Sciothrips cardamomi",
+    "cause": "Minute fringe-winged insect pest lacerating and sucking sap from tender capsules, flowers, and leaf sheaths.",
+    "symptoms": [
+      "Cork-like scabby, rough brownish-gray patches on developing cardamom capsules",
+      "Malformed, shriveled capsules with poor seed setting and reduced aroma grade",
+      "Silvery-white feeding streaks along leaf sheaths and unopened buds"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Trashing: peel off dry leaf sheaths around pseudostems where thrips hide and breed",
+        "Regulate shade to avoid excessive dry microclimate",
+        "Spray Beauveria bassiana (5 g/L) or Azadirachtin 1% (2 ml/L) at panicle emergence"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Spinosad 45% SC or Quinalphos 25% EC",
+          "targetStage": "Panicle emergence and early capsule formation",
+          "dosage": "0.3 ml Spinosad per liter OR 2.0 ml Quinalphos per liter",
+          "applicationMethod": "Directed spray onto panicles and pseudostem bases",
+          "sprayTiming": "Late afternoon after bee foraging ceases",
+          "intervalDays": 21,
+          "phiDays": 15,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Respirator",
+        "Gloves",
+        "Goggles",
+        "Long sleeves"
+      ],
+      "mixingHandling": [
+        "Use dedicated measuring cup"
+      ],
+      "storageDisposal": [
+        "Lock away from dried cardamom storage"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Cardamom relies on honeybees for pollination; spray only in late evening.",
+        "waterProtection": "Avoid drift into water sources."
+      },
+      "firstAid": "Flush eyes/skin immediately; seek medical help if swallowed.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Follow Spices Board Maximum Residue Limits (MRL) and pre-harvest intervals.",
+    "isCurated": true
+  },
+  {
+    "id": "cowpea_aphid_mosaic",
+    "crop": "Cowpea",
+    "diseaseName": "Cowpea Aphid & Aphid-Borne Mosaic",
+    "scientificName": "Aphis craccivora / Cowpea aphid-borne mosaic virus",
+    "cause": "Black cowpea aphids colonizing tender shoots, flowers, and pods while transmitting mosaic virus.",
+    "symptoms": [
+      "Dense clusters of shiny black aphids on growing tips, stems, and young pods",
+      "Leaf curling, puckering, and sticky honeydew with black sooty mold",
+      "Alternating dark green and yellow mosaic mottling on leaves"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Install yellow sticky traps (15/acre) and conserve natural predators like ladybird beetles",
+        "Spray Neem oil 3% (3 ml/L) + mild soap solution or Lecanicillium lecanii (5 g/L)",
+        "Uproot and destroy early virus-infected plants"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Flonicamid 50% WG or Thiamethoxam 25% WG",
+          "targetStage": "When aphid colonies exceed 10-15 per shoot",
+          "dosage": "0.3 g Flonicamid OR 0.25 g Thiamethoxam per liter of water",
+          "applicationMethod": "Foliar spray targeting shoot tips and leaf undersides",
+          "sprayTiming": "Early morning or evening",
+          "intervalDays": 14,
+          "phiDays": 10,
+          "reiHours": 12
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Gloves",
+        "Mask",
+        "Eye protection"
+      ],
+      "mixingHandling": [
+        "Prepare in open air"
+      ],
+      "storageDisposal": [
+        "Dispose empty sachets safely"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Avoid spraying during peak flowering.",
+        "waterProtection": "Keep 10m away from wells and ponds."
+      },
+      "firstAid": "Wash exposed skin with soap and water.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Observe pre-harvest interval strictly before picking tender vegetable cowpea pods.",
+    "isCurated": true
+  },
+  {
+    "id": "cowpea_pod_borer",
+    "crop": "Cowpea",
+    "diseaseName": "Spotted Pod Borer",
+    "scientificName": "Maruca vitrata",
+    "cause": "Lepidopteran larvae webbing flowers and boring into developing cowpea pods.",
+    "symptoms": [
+      "Webbed flower buds and young pods bound together with silk and dark frass pellets",
+      "Circular entry holes on pods with larval excreta pushed outside",
+      "Hollowed-out seeds inside damaged pods"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Set up pheromone traps (5/acre) for Maruca monitoring and mass trapping",
+        "Hand-pick and destroy webbed flowers and bored pods early",
+        "Spray Bacillus thuringiensis (Bt) 2 g/L or Neem Seed Kernel Extract (NSKE 5%)"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Chlorantraniliprole 18.5% SC or Emamectin Benzoate 5% SG",
+          "targetStage": "Flower initiation and early pod setting when larvae appear",
+          "dosage": "0.3 ml Chlorantraniliprole OR 0.4 g Emamectin Benzoate per liter",
+          "applicationMethod": "Directed foliar spray onto flower clusters and pods",
+          "sprayTiming": "Late afternoon",
+          "intervalDays": 14,
+          "phiDays": 7,
+          "reiHours": 12
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Nitrile gloves",
+        "Mask",
+        "Goggles"
+      ],
+      "mixingHandling": [
+        "Do not inhale dry SG granules"
+      ],
+      "storageDisposal": [
+        "Store out of reach of children"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Spray after sunset to protect foraging bees on cowpea blossoms.",
+        "waterProtection": "Toxic to aquatic organisms; avoid pond drift."
+      },
+      "firstAid": "Wash skin/eyes thoroughly.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Rotate insecticide modes of action to prevent borer resistance.",
+    "isCurated": true
+  },
+  {
+    "id": "cowpea_anthracnose",
+    "crop": "Cowpea",
+    "diseaseName": "Cowpea Anthracnose & Leaf Spot",
+    "scientificName": "Colletotrichum lindemuthianum",
+    "cause": "Seed- and debris-borne fungal pathogen favored by warm, wet, humid conditions.",
+    "symptoms": [
+      "Dark brown to black sunken lesions on pods, stems, and petioles",
+      "Reddish-brown necrotic streaks along veins on the underside of leaves",
+      "Pinkish spore masses in lesion centers during humid mornings"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Use certified disease-free seed treated with Trichoderma viride (4 g/kg seed)",
+        "Avoid overhead irrigation and remove infected crop residue after harvest",
+        "Spray Neem oil or Pseudomonas fluorescens (5 g/L) preventively"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Carbendazim 12% + Mancozeb 63% WP",
+          "targetStage": "First appearance of foliar or pod spots",
+          "dosage": "2.0 g per liter of water",
+          "applicationMethod": "Uniform foliar spray covering both leaf surfaces and pods",
+          "sprayTiming": "Calm morning weather",
+          "intervalDays": 10,
+          "phiDays": 7,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Gloves",
+        "Mask",
+        "Goggles"
+      ],
+      "mixingHandling": [
+        "Mix in ventilated area"
+      ],
+      "storageDisposal": [
+        "Keep in original labeled pack"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Low bee toxicity, still avoid direct spray on open flowers.",
+        "waterProtection": "Keep away from waterways."
+      },
+      "firstAid": "Wash with soap and water.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Do not save seeds from anthracnose-infected cowpea plants.",
+    "isCurated": true
+  },
+  {
+    "id": "bittergourd_downy_mildew",
+    "crop": "Bitter Gourd",
+    "diseaseName": "Downy Mildew",
+    "scientificName": "Pseudoperonospora cubensis",
+    "cause": "Obligate oomycete pathogen spreading rapidly in cool, dewy mornings and humid trellised canopies.",
+    "symptoms": [
+      "Angular pale-green to bright yellow spots bounded by leaf veins on upper surface",
+      "Purplish-gray downy fungal growth on the corresponding underside of leaves",
+      "Spots coalesce into dry brown necrotic patches causing rapid vine defoliation"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Train vines on overhead pandal/trellis for airflow and prune overcrowded lower leaves",
+        "Irrigate in morning at root zone rather than evening overhead sprinkling",
+        "Spray Potassium bicarbonate or Trichoderma/Pseudomonas bio-formulation preventively"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Cymoxanil 8% + Mancozeb 64% WP or Dimethomorph 50% WP",
+          "targetStage": "At first angular yellow leaf lesions",
+          "dosage": "2.5 g Cymoxanil+Mancozeb per liter of water",
+          "applicationMethod": "High-coverage spray targeting leaf undersides",
+          "sprayTiming": "Early morning",
+          "intervalDays": 7,
+          "phiDays": 5,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Mask",
+        "Nitrile gloves",
+        "Goggles"
+      ],
+      "mixingHandling": [
+        "Avoid inhaling wettable powder dust"
+      ],
+      "storageDisposal": [
+        "Dispose packets safely"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Spray before 8 AM or after 5 PM.",
+        "waterProtection": "Maintain 15m buffer from water bodies."
+      },
+      "firstAid": "Flush skin and eyes with clean water.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Observe 5-day PHI before harvesting bitter gourd fruits.",
+    "isCurated": true
+  },
+  {
+    "id": "bittergourd_fruit_fly",
+    "crop": "Bitter Gourd",
+    "diseaseName": "Melon Fruit Fly",
+    "scientificName": "Zeugodacus cucurbitae",
+    "cause": "Adult female flies puncture tender bitter gourd ovaries/fruits to lay eggs; maggots feed inside.",
+    "symptoms": [
+      "Pin-prick oviposition punctures with oozing resinous/brownish sap on young fruits",
+      "Curved, deformed, or prematurely yellowing bitter gourds",
+      "Soft watery internal rot filled with white legless maggots when cut open"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Install Cue-lure pheromone traps (6-8 traps/acre) to mass-trap male fruit flies",
+        "Bag developing young fruits with newspaper/butter-paper sleeves 3 days after pollination",
+        "Collect and deep-bury infested/fallen fruits; never leave them in the field"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Malathion 50% EC + Jaggery Bait Trap (Protein/Sugar Bait)",
+          "targetStage": "Spot-bait application on underside of trellis leaves (not on fruits)",
+          "dosage": "2.0 ml Malathion + 10 g jaggery per liter as spot bait spray",
+          "applicationMethod": "Spot spray on non-fruiting foliage or use inside bait stations",
+          "sprayTiming": "Morning when flies rest on foliage",
+          "intervalDays": 10,
+          "phiDays": 7,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Respirator",
+        "Gloves",
+        "Goggles"
+      ],
+      "mixingHandling": [
+        "Keep bait traps away from children and livestock"
+      ],
+      "storageDisposal": [
+        "Dispose used lure vials safely"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Use enclosed bait traps/cue-lure traps to avoid harming honeybees.",
+        "waterProtection": "Keep away from ponds and wells."
+      },
+      "firstAid": "Wash immediately; seek medical care if organophosphate exposure occurs.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Cue-lure traps and fruit bagging are the safest, residue-free primary controls.",
+    "isCurated": true
+  },
+  {
+    "id": "bittergourd_powdery_mildew",
+    "crop": "Bitter Gourd",
+    "diseaseName": "Powdery Mildew",
+    "scientificName": "Podosphaera xanthii",
+    "cause": "Ectoparasitic fungus thriving in warm, dry days and humid nights inside dense cucurbit canopies.",
+    "symptoms": [
+      "Talcum-like white powdery circular patches on upper and lower leaf surfaces",
+      "Infected leaves turn yellow, brittle, and dry prematurely",
+      "Reduced fruit size and sunburned vines"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Remove severely affected older leaves and improve trellis ventilation",
+        "Spray Neem oil (3 ml/L) or Potassium bicarbonate (5 g/L) weekly",
+        "Apply Ampelomyces quisqualis bio-fungicide if available"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Wettable Sulphur 80% WP or Azoxystrobin 23% SC",
+          "targetStage": "Early appearance of white powdery spots",
+          "dosage": "2.0 g Wettable Sulphur OR 1.0 ml Azoxystrobin per liter",
+          "applicationMethod": "Fine foliar spray across upper and lower canopy",
+          "sprayTiming": "Cool morning or evening (avoid >32°C for sulphur)",
+          "intervalDays": 10,
+          "phiDays": 5,
+          "reiHours": 12
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Mask",
+        "Gloves",
+        "Goggles"
+      ],
+      "mixingHandling": [
+        "Do not mix sulphur with oil sprays"
+      ],
+      "storageDisposal": [
+        "Store in cool dry place"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Spray outside peak bee hours.",
+        "waterProtection": "Avoid drift into water."
+      },
+      "firstAid": "Flush eyes and skin with clean water.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Avoid sulphur sprays when ambient temperature exceeds 32°C.",
+    "isCurated": true
+  },
+  {
+    "id": "nutmeg_leaf_rot_thread_blight",
+    "crop": "Nutmeg",
+    "diseaseName": "Leaf Rot & Thread Blight",
+    "scientificName": "Cylindrocladium spp. / Marasmius pulcherima",
+    "cause": "Fungal pathogens spreading during continuous monsoon humidity, dense shade, and splash dispersal.",
+    "symptoms": [
+      "Dark brown water-soaked necrotic blotches on nutmeg leaves and young twigs",
+      "Fine white or brown fungal threads binding withered dead leaves to branches",
+      "Extensive defoliation and twig dieback in shaded lower canopy"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Prune dead, matted twigs and thin excess shade trees to increase sunlight & airflow",
+        "Collect and burn fallen blighted leaves to break the spore cycle",
+        "Spray Pseudomonas fluorescens (10 g/L) or apply Trichoderma at root zone"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Bordeaux Mixture 1% or Copper Oxychloride 50% WP",
+          "targetStage": "Pre-monsoon and at first sign of leaf rot / thread blight",
+          "dosage": "1% Bordeaux Mixture OR 2.5 g Copper Oxychloride per liter",
+          "applicationMethod": "Thorough canopy spray wetting branches and foliage",
+          "sprayTiming": "During dry breaks in monsoon",
+          "intervalDays": 30,
+          "phiDays": 14,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Gloves",
+        "Mask",
+        "Goggles",
+        "Hat/full sleeves for tall tree spraying"
+      ],
+      "mixingHandling": [
+        "Use non-corrosive plastic tanks for copper sprays"
+      ],
+      "storageDisposal": [
+        "Dispose containers safely"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Low bee risk; avoid spraying open flowers.",
+        "waterProtection": "Avoid runoff into estate streams."
+      },
+      "firstAid": "Wash skin and eyes with clean water.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Consult Spices Board / KVK guidelines for high-canopy mist blower safety.",
+    "isCurated": true
+  },
+  {
+    "id": "nutmeg_fruit_rot",
+    "crop": "Nutmeg",
+    "diseaseName": "Fruit Rot & Premature Splitting",
+    "scientificName": "Phytophthora spp. / Diplodia natalensis",
+    "cause": "Fungal/oomycete infection of developing nutmeg pericarp during heavy monsoon rains.",
+    "symptoms": [
+      "Water-soaked dark brown discoloration starting at the stalk end or base of fruit",
+      "Premature splitting and rotting of pericarp before mace/nut maturity",
+      "White mycelial mat on rotting fruits followed by heavy fruit drop"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Gather and destroy all fallen rotting fruits and mummified pericarp",
+        "Improve basin drainage and mulch with dry leaves + Trichoderma",
+        "Avoid mechanical injury to branches during harvesting"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Bordeaux Mixture 1% or Potassium Phosphonate 40% SL",
+          "targetStage": "Prophylactic spray on developing fruits before heavy rains",
+          "dosage": "1% Bordeaux Mixture OR 3.0 ml Potassium Phosphonate per liter",
+          "applicationMethod": "Targeted spray on fruiting branches",
+          "sprayTiming": "Pre-monsoon and 30 days later",
+          "intervalDays": 30,
+          "phiDays": 14,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Mask",
+        "Gloves",
+        "Goggles"
+      ],
+      "mixingHandling": [
+        "Mix fresh Bordeaux before spraying"
+      ],
+      "storageDisposal": [
+        "Store away from harvested nutmeg/mace"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Safe when sprayed outside foraging hours.",
+        "waterProtection": "Maintain buffer from streams."
+      },
+      "firstAid": "Flush skin and eyes thoroughly.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Dry harvested nutmeg and mace promptly to prevent post-harvest mold.",
+    "isCurated": true
+  },
+  {
+    "id": "nutmeg_scale_mealybug",
+    "crop": "Nutmeg",
+    "diseaseName": "Scale Insects & Mealybugs",
+    "scientificName": "Saissetia nigra / Planococcus spp.",
+    "cause": "Sap-sucking scale insects and white cottony mealybugs infesting twigs, leaves, and fruit stalks, often tended by ants.",
+    "symptoms": [
+      "White cottony waxy clusters (mealybugs) or dark oval bumps (scales) along midribs and twigs",
+      "Black sooty mold coating upper leaf surfaces due to honeydew excretion",
+      "Yellowing, curling leaves and stunted new shoots"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Prune and burn heavily infested twigs; band tree trunks to block ants tending mealybugs",
+        "Spray Neem oil (3-5 ml/L) + soap solution or horticultural mineral oil",
+        "Release predatory ladybird beetles (Cryptolaemus montrouzieri) where available"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Buprofezin 25% SC or Imidacloprid 17.8% SL",
+          "targetStage": "Active crawler stage on twigs and foliage",
+          "dosage": "1.5 ml Buprofezin OR 0.5 ml Imidacloprid per liter",
+          "applicationMethod": "Drenching spray onto twigs, leaf undersides, and fruit stalks",
+          "sprayTiming": "Early morning or late afternoon",
+          "intervalDays": 21,
+          "phiDays": 14,
+          "reiHours": 12
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Respirator",
+        "Gloves",
+        "Goggles"
+      ],
+      "mixingHandling": [
+        "Avoid spray drift onto face when spraying overhead branches"
+      ],
+      "storageDisposal": [
+        "Triple rinse and dispose safely"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Do not spray during flowering.",
+        "waterProtection": "Keep away from water bodies."
+      },
+      "firstAid": "Wash skin and eyes with plenty of water.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Ant control at the trunk base significantly speeds up natural mealybug suppression.",
+    "isCurated": true
+  },
+  {
+    "id": "banana_panama_wilt",
+    "crop": "Banana",
+    "diseaseName": "Panama Wilt (Fusarium Wilt)",
+    "scientificName": "Fusarium oxysporum f. sp. cubense",
+    "cause": "Soil-borne fungal chlamydospores that survive for decades in the soil and colonize root vascular systems.",
+    "symptoms": [
+      "Yellowing of lower oldest leaves beginning from margin towards midrib",
+      "Buckling or collapse of leaf petiole near pseudostem forming skirt of dead leaves",
+      "Longitudinal splitting of outer pseudostem leaf sheaths near base",
+      "Reddish-brown or black discolored vascular strands when pseudostem is sliced open"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Plant tissue-culture disease-tested plantlets from accredited nurseries",
+        "Dip suckers in Carbendazim solution or biocontrol Trichoderma harzianum before planting",
+        "Strict quarantine: do not transfer tools, soil, or planting material from infested plots",
+        "Crop rotation with paddy rice (flood fallowing) for 6-12 months"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Carbendazim 50% WP (Soil Drench)",
+          "targetStage": "Root collar soil drench around affected plant perimeter",
+          "dosage": "2.0 g per liter of water (2-3 liters per mat)",
+          "applicationMethod": "Soil drenching around basin; systemic uptake through roots",
+          "sprayTiming": "Moist soil condition; avoid drenching parched or waterlogged soil",
+          "intervalDays": 30,
+          "phiDays": 30,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Nitrile gloves",
+        "Gumboots",
+        "Face shield during drenching"
+      ],
+      "mixingHandling": [
+        "Wear protective gloves when preparing soil drench"
+      ],
+      "storageDisposal": [
+        "Lock away safely"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Not applied to flowers; low bee risk.",
+        "waterProtection": "Prevent run-off into groundwater."
+      },
+      "firstAid": "Rinse eyes/skin; seek medical attention if swallowed.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "No chemical fully cures vascular wilt once inside the corm; sanitation is critical.",
+    "isCurated": true
+  },
+  {
+    "id": "chilli_anthracnose",
+    "crop": "Chilli",
+    "diseaseName": "Anthracnose / Fruit Rot / Dieback",
+    "scientificName": "Colletotrichum capsici",
+    "cause": "Fungus spread by rain splash and seed infection, causing severe dieback of twigs and rotten spots on pods.",
+    "symptoms": [
+      "Circular sunken necrotic spots with black concentric rings of acervuli on ripe fruits",
+      "Dieback of tender branches from top downwards",
+      "Premature dropping of ripe fruits causing severe financial loss"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Collect and burn all infected fruits and dried twigs",
+        "Seed treatment with Trichoderma viride (10g/kg)",
+        "Grow resistant cultivars like Pant C-1 or Arka Sweta"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Difenoconazole 25% EC",
+          "targetStage": "Foliar spray at flowering and fruit setting stage",
+          "dosage": "0.5 ml per liter of water",
+          "applicationMethod": "Thorough foliar spray covering flowers and developing pods",
+          "sprayTiming": "Dry morning",
+          "intervalDays": 10,
+          "phiDays": 7,
+          "reiHours": 24
+        },
+        {
+          "activeIngredient": "Mancozeb 75% WP",
+          "targetStage": "Protective spray during monsoon rains",
+          "dosage": "2.5 g per liter of water",
+          "applicationMethod": "Canopy drench spray",
+          "sprayTiming": "Between rain showers once leaf surface dries",
+          "intervalDays": 7,
+          "phiDays": 7,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Mask",
+        "Goggles",
+        "Gloves",
+        "Rubber boots"
+      ],
+      "mixingHandling": [
+        "Avoid skin contact; wash immediately"
+      ],
+      "storageDisposal": [
+        "Keep dry and locked"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Do not spray while pollinators are actively visiting open chilli blossoms.",
+        "waterProtection": "Keep clear of waterways."
+      },
+      "firstAid": "Flush affected skin with water for 15 minutes.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Adhere strictly to Pre-Harvest Interval (PHI) for green and dry chilli harvests.",
+    "isCurated": true
+  },
+  {
+    "id": "general_powdery_mildew",
+    "crop": "Tomato",
+    "diseaseName": "Powdery Mildew",
+    "scientificName": "Oidium neolycopersici / Erysiphe spp.",
+    "cause": "Ectoparasitic fungal spores spreading in warm, dry days followed by cool humid nights.",
+    "symptoms": [
+      "White talcum-powder-like fungal patches on upper leaf surfaces",
+      "Leaves gradually turn pale yellow beneath white colonies",
+      "Leaf curling, premature senescence, and reduced fruit size"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Prune heavily infected lower leaves and dispose outside field",
+        "Spray Wettable Sulphur 80% WP (2.0 g/L) or Potassium Bicarbonate (5 g/L)",
+        "Neem oil (3 ml/L) + mild soap emulsifier during cool evening hours",
+        "Improve canopy spacing and avoid excessive nitrogen fertilization"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "Wettable Sulphur 80% WP",
+          "targetStage": "Protective and eradicant spray at first white patches",
+          "dosage": "2.0 - 2.5 g per liter of water",
+          "applicationMethod": "Foliar spray covering upper leaf blades",
+          "sprayTiming": "Early morning or evening when temperature is below 30°C",
+          "intervalDays": 10,
+          "phiDays": 3,
+          "reiHours": 12
+        },
+        {
+          "activeIngredient": "Hexaconazole 5% EC",
+          "targetStage": "Systemic triazole control for persistent infection",
+          "dosage": "1.0 ml per liter of water",
+          "applicationMethod": "Full canopy foliar mist",
+          "sprayTiming": "Calm wind (<10 km/h)",
+          "intervalDays": 12,
+          "phiDays": 7,
+          "reiHours": 24
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Mask",
+        "Eye goggles",
+        "Nitrile gloves",
+        "Full sleeve shirt"
+      ],
+      "mixingHandling": [
+        "Do not mix sulphur with oil-based sprays within 14 days to avoid leaf burn"
+      ],
+      "storageDisposal": [
+        "Keep sealed in cool dry shed"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Low toxicity when dry; spray outside peak bee flight hours.",
+        "waterProtection": "Avoid contaminating open wells and irrigation ponds."
+      },
+      "firstAid": "Flush eyes and skin thoroughly with clean water for 15 minutes.",
+      "poisonHelpline": "1800-116-117"
+    },
+    "disclaimer": "Avoid spraying sulphur when ambient temperature exceeds 32°C to prevent phytotoxic leaf scorch.",
+    "isCurated": true
+  },
+  {
+    "id": "general_nutrient_deficiency",
+    "crop": "General",
+    "diseaseName": "Chlorosis / Nitrogen & Micronutrient Deficiency",
+    "scientificName": "Abiotic Nutritional Stress (N / Fe / Zn)",
+    "cause": "Insufficient soil nitrogen, iron, or zinc availability, waterlogged root hypoxia, or imbalanced soil pH.",
+    "symptoms": [
+      "Uniform pale green to yellow discoloration starting on older leaves (Nitrogen) or young leaves (Iron)",
+      "Interveinal chlorosis with veins remaining green while blade turns yellow",
+      "Stunted plant vigor without fungal spore rings or bacterial ooze"
+    ],
+    "controls": {
+      "organicCultural": [
+        "Apply well-decomposed vermicompost or enriched Farmyard Manure (FYM)",
+        "Foliar spray of Panchagavya (3%) or seaweed extract (2 ml/L)",
+        "Ensure proper field drainage to restore root oxygen uptake",
+        "Get soil tested under the Soil Health Card scheme before top-dressing"
+      ],
+      "chemicalOptions": [
+        {
+          "activeIngredient": "NPK 19:19:19 Water-Soluble Fertilizer / Zinc Sulphate (ZnSO4)",
+          "targetStage": "Corrective foliar nutrition during active vegetative growth",
+          "dosage": "5.0 g NPK 19:19:19 per liter OR 2.0 g ZnSO4 + 1.0 g lime per liter",
+          "applicationMethod": "Fine foliar spray across canopy",
+          "sprayTiming": "Early morning or late afternoon for optimal stomatal absorption",
+          "intervalDays": 14,
+          "phiDays": 0,
+          "reiHours": 4
+        }
+      ]
+    },
+    "safety": {
+      "ppeRequired": [
+        "Gloves",
+        "Dust mask when handling dry salts"
+      ],
+      "mixingHandling": [
+        "Dissolve completely in bucket before pouring into sprayer tank"
+      ],
+      "storageDisposal": [
+        "Store fertilizers in dry moisture-proof bags"
+      ],
+      "environmentalPrecautions": {
+        "beeProtection": "Safe for pollinators.",
+        "waterProtection": "Avoid over-application near water bodies to prevent eutrophication."
+      },
+      "firstAid": "Wash hands and face with soap and water after application.",
+      "poisonHelpline": "Kisan Call Center: 1800-180-1551"
+    },
+    "disclaimer": "Confirm nutrient deficiency with a Soil Health Card test before applying chemical fertilizers.",
+    "isCurated": true
+  }
+]
